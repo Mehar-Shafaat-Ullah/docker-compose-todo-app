@@ -12,24 +12,21 @@ This project demonstrates **multi-container Docker Compose** with a persistent d
 
 ## 🚀 Getting Started
 
-### 1️⃣ Clone the repository
+### 1️Clone the repository
 ```bash
 git clone https://github.com/<your-username>/docker-compose-todo-app.git
 cd docker-compose-todo-app
-2️⃣ Build and start containers
-bash
-Copy
-Edit
+2️ Build and start containers
+
 docker compose up --build
-3️⃣ Access the app
+3️ Access the app
 Frontend UI → http://localhost:8080
 
 Backend API → http://localhost:5000/tasks
 
+
 📸 How It Works
-java
-Copy
-Edit
+
 Browser
    ↓
 Frontend (Nginx) — http://localhost:8080
